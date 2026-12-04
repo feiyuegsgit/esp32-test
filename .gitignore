@@ -1,0 +1,35 @@
+# ESP32 / PlatformIO build artifacts
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+dist/
+*.elf
+*.bin
+*.hex
+*.map
+*.img
+
+# ESP-IDF
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# Python (build scripts / venv)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Logs and local config
+*.log
+.env
+secrets.h
